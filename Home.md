@@ -78,3 +78,5 @@ site visits = 1-2 hrs
 game developers conference #GDC16
 http://www.greyaliengames.com/
 https://en.wikipedia.org/wiki/Full_Indie
+
+# bonus: add exploding pumpkins
