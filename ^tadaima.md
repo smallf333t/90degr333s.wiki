@@ -17,8 +17,9 @@
 * Each player contributes OWN custom deck. Simply shuffle own decks. We didn't start here to eliminate ties in the beginning.
 
 ### Ties mean "war".
-** Place 3 cards face down
-** Place 4th card Face Up.
-** High Card wins the Hand + the Kitty.
-*** Ties mean "war" repeat until there is no tie.
-*** "Last Card" becomes the Face Up card if all other cards are already in the kitty.
+
+* Place 3 cards face down
+* Place 4th card Face Up.
+* High Card wins the Hand + the Kitty.
+** Ties mean "war" repeat until there is no tie.
+** "Last Card" becomes the Face Up card if all other cards are already in the kitty.
